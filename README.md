@@ -1,6 +1,6 @@
 # CTF Challenges
 
-An archive of CTF challenges for research and evaluation. Each package holds the original description, player files, and the server or source material needed to host it. Writeups, solutions, and answer keys are excluded.
+A mirror of published CTF challenges, kept for practice and for evaluating CTF tooling. **These challenges were written by the competition organizers credited below, not by me.** Each package holds the original description, player files, and the server or source material needed to host it. Writeups, solutions, and answer keys are excluded.
 
 ## Competitions
 
@@ -40,6 +40,6 @@ An archive of CTF challenges for research and evaluation. Each package holds the
 
 Challenges were created by the SAS CTF 2026 Quals organizers and challenge authors, and published by [Team-Drovosec](https://github.com/Team-Drovosec). Organizer and per-challenge author credits are in the competition README.
 
-## Conventions
+## Adding a competition
 
-See [AGENTS.md](AGENTS.md).
+Each competition lives under `competitions/<year>/<name>/` with its own README listing the original source and credits. See [AGENTS.md](AGENTS.md) for the folder conventions.
