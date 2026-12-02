@@ -23,15 +23,15 @@ Challenge authors are listed per challenge below. Published by [Team-Drovosec](h
 - `server/`, `vm/`, `sources/`: operator and source material, kept separate from `static/`.
 - Each challenge `manifest.json` lists every file with its size and SHA-256.
 
-Removed from the packages: writeups, solution sections, solver and exploit scripts, and explicit answer keys. Reference flags in server configuration are replaced with `SAS{placeholder}`. The removed material is kept outside this repository.
+Writeups, solution sections, solver and exploit scripts, and answer keys are not included. Flags in server configuration are replaced with `SAS{placeholder}`.
 
 Status: `ready` means participant files are present. `incomplete` means a required file is external and not included. `source_only` means the upstream published no participant attachment.
 
 ## Known gaps
 
 - `game-guba/`: two external archives referenced by the upstream README are not included (`ctf_guba_...bsp`, about 189 MB; `v3.7z`, about 2.6 GB).
-- `rev-cerum/`: `sources/Cerum/resources/flag.jpg` (a BMP resource) is excluded pending review.
-- `web-naas/`: `sources/client/cmd/solver.go` (a hidden `solver` subcommand) is excluded pending review. The Go client may not build without it.
+- `rev-cerum/`: `sources/Cerum/resources/flag.jpg` (a BMP resource) is not included.
+- `web-naas/`: `sources/client/cmd/solver.go` (a hidden `solver` subcommand) is not included. The Go client may not build without it.
 - `mlw-cyrill/`: the upstream has no attachments; only the README is present.
 
 ## Challenge index
